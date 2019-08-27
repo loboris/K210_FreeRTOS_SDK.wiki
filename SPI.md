@@ -21,11 +21,11 @@ Corresponding header file `devices.h`
 
 Provide the following interfaces
 
-- [spi\_get\_device](#spigetdevice)
-- [spi\_dev\_config\_non\_standard](#spidevconfignonstandard)
-- [spi\_dev\_set\_clock\_rate](#spidevsetclockrate)
-- [spi\_dev\_transfer\_full\_duplex](#spidevtransferfullduplex)
-- [spi\_dev\_transfer\_sequential](#spidevtransfersequential)
+- [spi\_get\_device](#spi_getdevice)
+- [spi\_dev\_config\_non\_standard](#spi_dev_config_non_standard)
+- [spi\_dev\_set\_clock\_rate](#spi_dev_setcloc_krate)
+- [spi\_dev\_transfer\_full\_duplex](#spi_dev_transfer_full_duplex)
+- [spi\_dev\_transfer\_sequential](#spi_dev_transfer_sequential)
 - [spi\_dev\_fill](#spidevfill)
 
 ### spi\_get\_device
