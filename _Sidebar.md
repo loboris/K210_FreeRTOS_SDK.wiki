@@ -2,7 +2,7 @@
 # Content
 
 * [[Home|home]]
-* [[System|system]]
+* [[System control (SYSCTL)|system]]
 
 ***
 [home]: https://github.com/loboris/K210_FreeRTOS_SDK/wik/Home
