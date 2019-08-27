@@ -17,11 +17,11 @@ Corresponding header file `devices.h`
 
 Provide the following interfaces
 
-- [io\_open](#ioopen)
-- [io\_close](#ioclose)
-- [io\_read](#ioread)
-- [io\_write](#iowrite)
-- [io\_control](#iocontrol)
+- [io\_open](#io_open)
+- [io\_close](#io_close)
+- [io\_read](#io_read)
+- [io\_write](#io_write)
+- [io\_control](#io_control)
 
 ### io\_open
 
