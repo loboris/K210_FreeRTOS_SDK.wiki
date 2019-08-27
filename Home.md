@@ -1,3 +1,5 @@
+Work in progress ...
+
 # Kendryte K210 SDK with FreeRTOS
 
 Modified to make the SDK work better with MicroPython, but can be used as SDK for other applications to.
