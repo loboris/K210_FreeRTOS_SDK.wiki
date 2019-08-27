@@ -17,8 +17,8 @@ Corresponding header file `hal.h`
 
 Provide the following interfaces
 
-- [system\_set\_cpu\_frequency](#systemsetcpufrequency)
-- [system\_install\_custom\_driver](#systeminstallcustomdriver)
+- [system\_set\_cpu\_frequency](#system_set_cpu_frequency)
+- [system\_install\_custom\_driver](#system_install_custom_driver)
 
 ### system\_set\_cpu\_frequency
 
@@ -76,8 +76,8 @@ system_set_cpu_frequency(400000000);
 
 The relevant data types and data structures are defined as follows:
 
-- [driver\_base\_t](#driverbaset): The base class for the driver implementation.
-- [custom\_driver\_t](#customdrivert): Custom drive implementation.
+- [driver\_base\_t](#driver_base_t): The base class for the driver implementation.
+- [custom\_driver\_t](#custom_driver_t): Custom drive implementation.
 
 ### driver\_base\_t
 
